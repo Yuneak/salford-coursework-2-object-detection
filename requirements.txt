@@ -1,0 +1,4 @@
+ultralytics==8.4.219
+matplotlib==3.11.2
+PyYAML==6.0.4
+ipykernel==7.4.0
